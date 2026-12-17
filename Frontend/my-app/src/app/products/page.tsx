@@ -29,6 +29,7 @@ export default async function ProductsPage({
           {/* heading waisi hi */}
           <div className="relative">
             <div className="flex gap-5 overflow-x-auto pb-4 snap-x snap-mandatory scrollbar-hide">
+          
               {featuredProducts.map((product) => (
                 <ProductCard key={product.product_id} product={product} compact />
               ))}

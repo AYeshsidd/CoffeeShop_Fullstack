@@ -30,8 +30,11 @@ def delete_category(db: Session, category: Category):
     db.delete(category)
     db.commit()
 
-def get_all_products(db: Session):
-    return db.query(Products).all()
+def get_all_products(db: Session, category_id: int = None):
+    query = db.query(Products)
+    if category_id is not None:
+        query = query.filter(Products.category_id == category_id)
+    return query.all()
 
 
 def get_product_by_id(db: Session, product_id: int):
