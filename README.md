@@ -28,7 +28,7 @@ Coffee Shop is a full-stack web application inspired by modern cafés and coffee
 - **Relational Database:** MySQL integration using SQLAlchemy ORM.
 - **Database Migrations:** Schema versioning and migration management with Alembic.
 - **Product & Category Management:** Backend functionality for organizing shop products.
-- **Shopping Cart:** Cart functionality for the e-commerce experience.
+- **Shopping Cart:** Cart & checkout functionality for the e-commerce experience.
 - **Reusable Components:** Structured frontend components and consistent UI patterns.
 
 ## Technical Skills & Backend Learnings
