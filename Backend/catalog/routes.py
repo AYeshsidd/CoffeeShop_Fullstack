@@ -48,8 +48,8 @@ product_router = APIRouter(prefix="/products", tags=["Products"])
 
 # ---------- PUBLIC ROUTE ----------
 @product_router.get("/", response_model=list[ProductOut])
-def list_products(db: Session = Depends(get_db)):
-    return crud.get_all_products(db)
+def list_products(db: Session = Depends(get_db), category_id: int = None,):
+    return crud.get_all_products(db,category_id) #category filtered here
 
 
 # ADMIN-ONLY Product ROUTE ----------
